@@ -1,0 +1,5 @@
+
+<%-- Fragmento de Encabezado --%>
+<header style="background-color: #f0f0f0; padding: 15px; border-bottom: 2px solid #ccc; text-align: center;">
+    <h1>Mi Aplicación (NetBeans)</h1>
+</header>

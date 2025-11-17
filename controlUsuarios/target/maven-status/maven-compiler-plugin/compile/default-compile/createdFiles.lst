@@ -1,0 +1,3 @@
+com\miniapp\controlusuarios\UploadServlet.class
+com\miniapp\controlusuarios\AuthFilter.class
+com\miniapp\controlusuarios\LoginServlet.class
